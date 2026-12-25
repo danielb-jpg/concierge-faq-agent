@@ -1,0 +1,30 @@
+{
+  "name": "Gloss Atelier",
+  "whatsapp": "2348000000000",
+  "greeting": "Hi! 💅 I can help with prices, timing and booking at Gloss Atelier. What would you like to know?",
+  "color": "#FF4F9A",
+  "suggestions": ["How much is a Gel-X set?", "How long does a full set take?", "Do you do soak-off?", "Where are you located?"],
+  "basics": {
+    "address": "22 Adeola Odeku Street, Victoria Island, Lagos",
+    "hours": "Mon to Sat 9am to 8pm, Sunday 12pm to 6pm",
+    "phone": "+234 800 000 0000"
+  },
+  "faqs": [
+    {"q": "How much is an acrylic full set?", "a": "Acrylic full sets start from ₦25,000. Medium length adds ₦5,000 and long adds ₦10,000."},
+    {"q": "How much is a Gel-X set?", "a": "Gel-X full sets start from ₦25,000, with the same length add-ons: medium +₦5,000, long +₦10,000."},
+    {"q": "How much is polygel or builder gel (BIAB)?", "a": "Polygel with tips is ₦20,000. Builder gel (BIAB) starts from ₦25,000."},
+    {"q": "How much are manicures and pedicures?", "a": "Classic manicure ₦10,000, gel manicure ₦15,000, classic pedicure ₦12,000, gel pedicure ₦17,000. A mani and pedi combo starts from ₦35,000."},
+    {"q": "How much is nail art?", "a": "Nail art is ₦2,500 per nail, 3D designs are ₦2,500 per nail, stones and charms start from ₦1,000 per nail, French tips start from ₦10,000, chrome full set is ₦15,500 and cat-eye polish starts from ₦3,000."},
+    {"q": "How long does a full set take?", "a": "A plain full set takes about 1.5 to 2 hours. Custom art and long lengths can take up to 3 hours."},
+    {"q": "Do you do soak-off or take-out of old sets?", "a": "Yes. Soak-off or take-out is ₦5,000 and adds about 20 to 40 minutes to your appointment."},
+    {"q": "How much is a refill?", "a": "Refills start from ₦16,000."},
+    {"q": "Do I need to pay a deposit?", "a": "Yes, a small deposit secures your slot and is deducted from your total. Please arrive on time, or the design may need to be shortened."},
+    {"q": "Do you do nails for men?", "a": "Yes, a manicure for men is ₦10,000."},
+    {"q": "What shapes and lengths do you offer?", "a": "We do almond, coffin, square, oval and stiletto shapes in short, medium and long lengths."},
+    {"q": "Can I design my set online first?", "a": "Yes! Use the set builder on our website to pick type, shape, length, finish, art and colour and see an estimate before you book."}
+  ],
+  "info": [
+    "Gloss Atelier is a nail studio in Victoria Island, Lagos. We do acrylics, Gel-X, polygel, builder gel, manicures, pedicures and custom nail art.",
+    "Stick-on sets start from ₦8,000. Nail repair is ₦2,500 per nail. Paraffin or jelly pedicures start from ₦15,000."
+  ]
+}

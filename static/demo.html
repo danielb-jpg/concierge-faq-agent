@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concierge FAQ Agent — demo</title>
+<style>
+  body{font-family:system-ui,sans-serif;max-width:640px;margin:48px auto;padding:0 20px;line-height:1.6;color:#1d1b2e}
+  h1{margin-bottom:4px}code{background:#f0eef4;padding:2px 6px;border-radius:6px;font-size:.9em}
+  pre{background:#1d1b2e;color:#f6f4f8;padding:14px;border-radius:12px;overflow-x:auto;font-size:.85rem}
+  .row{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+  a.b{padding:8px 16px;border-radius:99px;border:1px solid #d8d3e0;text-decoration:none;color:inherit}
+  a.b.on{background:#1d1b2e;color:#fff;border-color:#1d1b2e}
+</style>
+</head>
+<body>
+<h1>Concierge FAQ Agent</h1>
+<p>Click the chat bubble in the bottom-left corner and ask a question. Pick a business to test:</p>
+<div class="row" id="biz"></div>
+<p>Any website can use it with one line:</p>
+<pre id="snip"></pre>
+<script>
+  var params = new URLSearchParams(location.search);
+  fetch('/health').then(r => r.json()).then(h => {
+    var cur = params.get('business') || h.businesses[0];
+    document.getElementById('biz').innerHTML = h.businesses.map(b =>
+      '<a class="b' + (b === cur ? ' on' : '') + '" href="?business=' + b + '">' + b + '</a>').join('');
+    document.getElementById('snip').textContent =
+      '<script src="' + location.origin + '/widget.js" data-business="' + cur + '"><\/script>';
+    var s = document.createElement('script');
+    s.src = '/widget.js'; s.dataset.business = cur;
+    document.body.appendChild(s);
+  });
+</script>
+</body>
+</html>

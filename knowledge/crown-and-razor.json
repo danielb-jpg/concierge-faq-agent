@@ -1,0 +1,25 @@
+{
+  "name": "Crown & Razor Barber Lounge",
+  "whatsapp": "2348000000000",
+  "greeting": "Welcome to Crown & Razor 💈 Ask me about cuts, prices or booking a chair.",
+  "color": "#C9A24B",
+  "suggestions": ["How much is a haircut?", "Do you do beard trims?", "Do you take walk-ins?", "What are your hours?"],
+  "basics": {
+    "address": "21 Marina Close, Lagos",
+    "hours": "Mon to Fri 9am to 8pm, Saturday 8am to 9pm, Sunday 12pm to 6pm",
+    "phone": "+234 800 000 0000"
+  },
+  "faqs": [
+    {"q": "How much is a haircut?", "a": "The Signature Cut is ₦6,000 (about 45 minutes) and includes a consultation, precision cut, finish and styling."},
+    {"q": "How much is a beard trim or shave?", "a": "Beard Sculpt is ₦4,000 (30 min) and a Hot Towel Shave is ₦5,000 (35 min)."},
+    {"q": "Do you do a cut and beard together?", "a": "Yes, Cut + Beard is ₦9,000 and takes about 70 minutes."},
+    {"q": "How much is The Royal?", "a": "The Royal is ₦15,000 for about 2 hours: cut, beard, hot towel and facial."},
+    {"q": "Do you cut kids' hair?", "a": "Yes, the Young Gentleman cut for boys under 12 is ₦3,500 (30 minutes)."},
+    {"q": "Do you take walk-ins?", "a": "Walk-ins are welcome, but bookings are preferred so you don't wait."},
+    {"q": "Do you do hair colouring or line-ups?", "a": "Yes. Colour and Cover is ₦7,000 (60 min) and a Line-up is ₦2,500 (15 min)."},
+    {"q": "Who are your barbers?", "a": "Tunde is our master barber (skin fades and tapers), Emeka is our beard specialist, and Segun does classic cuts and scissor work."}
+  ],
+  "info": [
+    "Crown & Razor is a barber lounge in Lagos offering precision cuts, sculpted beards and hot towel shaves."
+  ]
+}

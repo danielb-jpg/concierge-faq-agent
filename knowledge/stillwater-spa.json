@@ -1,0 +1,27 @@
+{
+  "name": "Stillwater Spa",
+  "whatsapp": "2348000000000",
+  "greeting": "Welcome to Stillwater 🌿 Ask me about treatments, spa days or memberships.",
+  "color": "#4F6B52",
+  "suggestions": ["What spa days do you offer?", "How much is a Swedish massage?", "Do you have couples massage?", "What are your opening hours?"],
+  "basics": {
+    "address": "9 Bourdillon Road, Ikoyi, Lagos",
+    "hours": "Mon to Sat 9am to 9pm, Sunday 12pm to 7pm",
+    "phone": "+234 800 000 0000"
+  },
+  "faqs": [
+    {"q": "What spa days do you offer?", "a": "The Rejuvenation (1h 25 min, from ₦47,000) with steam, a 45-minute massage and an express facial. The Restorative (2h 20 min, from ₦93,000) with steam and sauna, hammam scrub, a 60-minute massage and a hydrating facial. The Full Retreat (3h 25 min, from ₦172,000) with steam, sauna, hammam, a 90-minute hot stone massage, signature facial, spa pedicure and herbal tea."},
+    {"q": "How much is a massage?", "a": "Swedish massage is ₦32,000 (60 min), aromatherapy ₦38,000 (90 min), deep tissue ₦45,000 (60 min), hot stone ₦75,000 (90 min), sports massage ₦38,000 (45 min) and head and scalp massage ₦20,000 (30 min)."},
+    {"q": "Do you have couples massage?", "a": "Yes, a couples massage in a private suite is ₦68,000 for 60 minutes."},
+    {"q": "Do you offer prenatal massage?", "a": "Yes, prenatal massage starts from ₦40,000 for 60 minutes. Please tell us how far along you are when booking."},
+    {"q": "How much are facials?", "a": "Clean-up facial ₦30,000 (60 min), vitamin C and collagen facial ₦25,000 (30 min) and back facial ₦20,000 (45 min)."},
+    {"q": "What body treatments do you have?", "a": "Moroccan hammam ₦70,000 (60 min), body scrub and wrap ₦60,000 (90 min), body scrub ₦40,000 (60 min) and radiant glow scrub ₦70,000 (45 min)."},
+    {"q": "How much are steam and sauna?", "a": "A steam bath is ₦20,000 for 30 minutes and a sauna session is ₦10,500 for 45 minutes. Both are included with spa days."},
+    {"q": "Do you have memberships?", "a": "Yes. Calm is ₦65,000 a month (1 massage and 1 steam session). Restore is ₦120,000 a month (2 massages, 1 signature facial, unlimited steam). Retreat is ₦200,000 a month (weekly massage, monthly hammam scrub, unlimited steam and sauna, priority booking)."},
+    {"q": "Should I arrive early?", "a": "Yes, please arrive about 10 minutes before your appointment."}
+  ],
+  "info": [
+    "Stillwater is a wellness retreat in Ikoyi, Lagos, with a steam room, sauna, quiet lounge, couples suite, herbal tea bar and garden terrace.",
+    "A spa pedicure is ₦24,500 (2 hours). Foot reflexology is ₦20,000 (30 min)."
+  ]
+}
