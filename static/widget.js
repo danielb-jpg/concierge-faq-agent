@@ -104,23 +104,38 @@
   $('#fm').addEventListener('submit', function (e) { e.preventDefault(); var v = input.value; input.value = ''; ask(v); });
   $('.fab').addEventListener('click', function () { panel.classList.toggle('open'); if (panel.classList.contains('open')) input.focus(); });
 
-  fetch(api + '/api/config/' + encodeURIComponent(biz))
-    .then(function (r) { if (!r.ok) throw 0; return r.json(); })
-    .then(function (c) {
-      cfg = c;
-      host.style.setProperty('--c', tag.dataset.color || c.color);
-      root.host.style.setProperty('--c', tag.dataset.color || c.color);
-      $('#nm').textContent = c.name;
-      bubble(c.greeting, 'bot');
-      if (c.suggestions.length) {
-        var box = document.createElement('div'); box.className = 'sug';
-        c.suggestions.forEach(function (q) {
-          var b = document.createElement('button'); b.textContent = q;
-          b.addEventListener('click', function () { ask(q); });
-          box.appendChild(b);
-        });
-        msgs.appendChild(box);
-      }
-    })
-    .catch(function () { console.error('[concierge] could not load business "' + biz + '" from ' + api); host.remove(); });
+  // Load the business details. On Render's free plan the server sleeps when idle and can take
+  // up to a minute to wake, so we keep the bubble visible and retry quietly instead of giving up.
+  var ready = false, warned = false, tries = 0;
+  function setup(c) {
+    cfg = c; ready = true;
+    host.style.setProperty('--c', tag.dataset.color || c.color);
+    $('#nm').textContent = c.name;
+    var w = msgs.querySelector('.wake'); if (w) w.remove();
+    bubble(c.greeting, 'bot');
+    if (c.suggestions.length) {
+      var box = document.createElement('div'); box.className = 'sug';
+      c.suggestions.forEach(function (q) {
+        var b = document.createElement('button'); b.textContent = q;
+        b.addEventListener('click', function () { ask(q); });
+        box.appendChild(b);
+      });
+      msgs.appendChild(box);
+    }
+  }
+  function load() {
+    tries++;
+    fetch(api + '/api/config/' + encodeURIComponent(biz))
+      .then(function (r) { if (r.status === 404) { console.error('[concierge] unknown business "' + biz + '"'); return null; } if (!r.ok) throw 0; return r.json(); })
+      .then(function (c) { if (c) setup(c); })
+      .catch(function () { if (tries < 25) setTimeout(load, 4000); else console.error('[concierge] could not reach ' + api); });
+  }
+  host.style.setProperty('--c', tag.dataset.color || '#1D1B2E');
+  $('.fab').addEventListener('click', function () {
+    if (!ready && !warned && panel.classList.contains('open')) {
+      warned = true;
+      var d = bubble('Just waking up, one moment…', 'bot'); d.classList.add('wake');
+    }
+  });
+  load();
 })();
